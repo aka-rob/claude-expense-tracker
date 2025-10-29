@@ -1,0 +1,112 @@
+[
+  {
+    "description": "Flight to Seattle",
+    "amount": 325.5,
+    "category": "Travel",
+    "date": "2025-10-19",
+    "trip_name": "Seattle Conference 2024",
+    "id": "750a44f3-c8dd-4dd4-bb18-60a955bcf715",
+    "receipt_path": null,
+    "notes": null
+  },
+  {
+    "description": "Hotel - 3 nights",
+    "amount": 540.0,
+    "category": "Lodging",
+    "date": "2025-10-20",
+    "trip_name": "Seattle Conference 2024",
+    "id": "7221b2b4-2f16-49e2-95f6-fb52a4d3e588",
+    "receipt_path": null,
+    "notes": null
+  },
+  {
+    "description": "Airport taxi",
+    "amount": 45.0,
+    "category": "Transportation",
+    "date": "2025-10-19",
+    "trip_name": "Seattle Conference 2024",
+    "id": "21049c6f-2de5-495e-aa97-bace53ad0338",
+    "receipt_path": null,
+    "notes": null
+  },
+  {
+    "description": "Conference registration",
+    "amount": 299.0,
+    "category": "Other",
+    "date": "2025-10-20",
+    "trip_name": "Seattle Conference 2024",
+    "id": "08581b24-9db5-47c9-b844-eec9198da918",
+    "receipt_path": null,
+    "notes": null
+  },
+  {
+    "description": "Client dinner",
+    "amount": 125.75,
+    "category": "Meals",
+    "date": "2025-10-21",
+    "trip_name": "Seattle Conference 2024",
+    "id": "8bd53a88-3d89-4367-90a2-82c87991540a",
+    "receipt_path": null,
+    "notes": null
+  },
+  {
+    "description": "Breakfast meeting",
+    "amount": 32.5,
+    "category": "Meals",
+    "date": "2025-10-20",
+    "trip_name": "Seattle Conference 2024",
+    "id": "f6173add-227b-445f-989c-e8286eb426ea",
+    "receipt_path": null,
+    "notes": null
+  },
+  {
+    "description": "Return taxi",
+    "amount": 48.0,
+    "category": "Transportation",
+    "date": "2025-10-22",
+    "trip_name": "Seattle Conference 2024",
+    "id": "353fe4ac-7339-4b4a-a66b-3e57f7a1240e",
+    "receipt_path": null,
+    "notes": null
+  },
+  {
+    "description": "Round-trip train ticket",
+    "amount": 180.0,
+    "category": "Travel",
+    "date": "2025-10-24",
+    "trip_name": "Boston Client Meeting",
+    "id": "d3d3dadd-19ba-41c2-af13-4343a2db9b65",
+    "receipt_path": null,
+    "notes": null
+  },
+  {
+    "description": "Hotel - 1 night",
+    "amount": 195.0,
+    "category": "Lodging",
+    "date": "2025-10-25",
+    "trip_name": "Boston Client Meeting",
+    "id": "b29d8a33-6ad0-4b0c-b28e-cf8d7c01769c",
+    "receipt_path": null,
+    "notes": null
+  },
+  {
+    "description": "Lunch with client",
+    "amount": 78.5,
+    "category": "Meals",
+    "date": "2025-10-25",
+    "trip_name": "Boston Client Meeting",
+    "id": "f007a598-5dd4-4e85-aeb1-474e36ea9adb",
+    "receipt_path": null,
+    "notes": null
+  },
+  {
+    "description": "Office supplies",
+    "amount": 45.25,
+    "category": "Supplies",
+    "date": "2025-10-25",
+    "trip_name": "Boston Client Meeting",
+    "id": "6b9d27e7-25ae-414e-a271-4ec48a1efdd9",
+    "receipt_path": null,
+    "notes": null
+  }
+]
